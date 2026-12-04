@@ -50,11 +50,11 @@ Conduct reconnaissance against the hospital web application, identify exposed en
 
 ### 1. Reconnaissance – Kali Linux
 
-![Reconnaissance Screenshot 1](screenshots/m1-reconnaissance-01.png)
+![Reconnaissance Screenshot 1](m1-reconnaissance-01.png)
 
 ### 2. Reconnaissance – Kali Linux
 
-![Reconnaissance Screenshot 2](screenshots/m1-reconnaissance-02.png)
+![Reconnaissance Screenshot 2](m1-reconnaissance-02.png)
 
 ### 3. Successful Access – Patient PDF Reports
 
@@ -62,7 +62,7 @@ The login portal was successfully bypassed through SQL injection, providing acce
 
 Three confidential PDF laboratory reports were retrieved.
 
-![Retrieved Patient PDF Files](screenshots/m1-patient-pdf-files.png)
+![Retrieved Patient PDF Files](m1-patient-pdf-files.png)
 
 ## Outcome
 
@@ -96,25 +96,25 @@ Analyse and recover the passwords protecting the three retrieved patient PDF lab
 
 Used password-cracking techniques and hash analysis to recover the password protecting the first patient's PDF report.
 
-![Patient 1 Password Recovery](screenshots/m2-patient1-password-cracking.png)
+![Patient 1 Password Recovery](m2-patient1-password-cracking.png)
 
 ### 2. Patient 1 – Laboratory Report
 
 Successfully accessed the first patient's confidential laboratory report after recovering its password.
 
-![Patient 1 Laboratory Report](screenshots/m2-patient1-lab-report.png)
+![Patient 1 Laboratory Report](m2-patient1-lab-report.png)
 
 ### 3. Patient 2 – Password Recovery
 
 Applied password-cracking techniques and hash analysis to recover the password protecting the second patient's PDF report.
 
-![Patient 2 Password Recovery](screenshots/m2-patient2-password-cracking.png)
+![Patient 2 Password Recovery](m2-patient2-password-cracking.png)
 
 ### 4. Patient 2 – Laboratory Report
 
 Successfully accessed the second patient's laboratory report after recovering its password.
 
-![Patient 2 Laboratory Report](screenshots/m2-patient2-lab-report.png)
+![Patient 2 Laboratory Report](m2-patient2-lab-report.png)
 
 ## Outcome
 
